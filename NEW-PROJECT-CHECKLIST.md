@@ -12,4 +12,6 @@ Before you make your project public make sure you have the following:
 - [ ] .editorconfig
 - [ ] git templates for issues and pullrequests (optional)
 - [ ] `First PR` labels on issues
+- [ ] Documentation
+- [ ] Tests
 
