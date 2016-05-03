@@ -10,6 +10,8 @@ Here are examples of CoCs on other projects:
  <li><a href="http://contributor-covenant.org/">Contribute Covenant</a></li>
 </ul>
 
-Make sure you have an email set up for people to contact if there is a breach of the CoC.
+## Contact information
+It's better to have multiple means of contact to report violations.  This can be email, IRC, Slack. Be descriptive about what you want from the reporter. 
 
+## Enforcement
 Having a CoC is not just adding a markdown file. You need to have a plan for what to do if something happens that violates your CoC.  Code of Conducts are not a new concept; they have been around for a long time. You can find resources online (usually HR and business related) for how to deal with violations, but there is no boilerplate for that. Decide on what you think is appropriate punishment, write it down and adhere to that. Hopefully, you'll never have an issue, but be proactive.
