@@ -2,7 +2,7 @@ There's one fact that unites you with everyone else creating open source project
 
 Here's some tips for preventing burnout-
 
-**THE MOST IMPORTANT THING YOU SHOULD DO IS HAVE DOWNTIME**
+**THE MOST IMPORTANT THING YOU SHOULD DO IS HAVE DOWNTIME**     
 Take a vacation. Take a walk. Schedule daily YOU time that has nothing to do with your project. Exercise. 
 
 **Frustrating Users**    
