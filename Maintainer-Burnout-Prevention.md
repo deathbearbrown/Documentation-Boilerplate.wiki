@@ -17,9 +17,5 @@ Someone opens an issue with a bug?  Ask them to make a PR!
 **Get Perspective**    
 ~~If you're using this boilerplate, chances are you're writing javascript. No one on their deathbed has ever wished that they wrote more javascript in their life.~~
 
-
-
-
-
 Resources:
 - [Help open-source maintainers stay sane](https://github.com/isaacs/github/issues/167)
