@@ -8,7 +8,8 @@ Design gives your work purpose and direction. It makes your software good; Witho
 - [Redpen](https://redpen.io/projects): for getting feedback on wireframes or mockups
 
 **Methods:**    
-- [18f design methods wiki](https://methods.18f.gov/)
+- [18f design](https://methods.18f.gov/)
+- [OOUX](http://alistapart.com/article/object-oriented-ux): Content strategy
 
 # TEMPLATES
 ## Shared vocabulary 
