@@ -1,11 +1,50 @@
 Before you make your project public make sure you have the following:
 
 - [ ] Readme with the following:
-  - [ ] High Level thesis about what your project does
-  - [ ] Link to Documentation
-  - [ ] Instructions for local development.  
-        Note: Make these as detailed as possible. Do not make assumptions that a new user will know to run `npm install` just because you have a `package.json` file.
-  - [ ] License information
+```
+$project
+========
+
+$project will solve your problem of where to start with documentation,
+by providing a basic explanation of how to do it easily.
+
+Look how easy it is to use:
+
+    import project
+    # Get your stuff done
+    project.do_stuff()
+
+Features
+--------
+
+- Be awesome
+- Make things faster
+
+Installation
+------------
+
+Install $project by running:
+
+    install project
+
+Contribute
+----------
+
+- Issue Tracker: github.com/$project/$project/issues
+- Source Code: github.com/$project/$project
+
+Support
+-------
+
+If you are having issues, please let us know.
+We have a mailing list located at: project@google-groups.com
+
+License
+-------
+
+The project is licensed under the BSD license.
+```
+
 - [ ] License
 - [ ] Contributing guidelines
 - [ ] Code of Conduct
