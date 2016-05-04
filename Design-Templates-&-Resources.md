@@ -1,9 +1,13 @@
 Design gives your work purpose and direction. It makes your software good; Without it, your software is bad. 
 
 # RESOURCES
-**Collaboration:**
+**Collaboration:**    
 - [Designing on a distributed team](https://18f.gsa.gov/2016/04/27/making-a-distributed-design-team-work/)
-**Methods:**
+- [Boardthing](http://boardthing.com/): online whiteboarding and stickynotes
+- [Screenhero](https://screenhero.com/): for pair designing
+- [Redpen](https://redpen.io/projects): for getting feedback on wireframes or mockups
+
+**Methods:**    
 - [18f design methods wiki](https://methods.18f.gov/)
 
 # TEMPLATES
