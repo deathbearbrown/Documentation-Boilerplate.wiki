@@ -1,0 +1,2 @@
+- [how ampersand does it](https://github.com/AmpersandJS/ampersand-model/blob/master/package.json#L41-L44)
+- [github docs on releases](https://help.github.com/articles/creating-releases/)

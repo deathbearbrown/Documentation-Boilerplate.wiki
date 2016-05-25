@@ -1,1 +1,0 @@
-- [how ampersand does it](https://github.com/AmpersandJS/ampersand-model/blob/master/package.json#L41-L44)
